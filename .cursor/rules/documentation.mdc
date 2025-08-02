@@ -1,0 +1,54 @@
+---
+description: Rules for writing and maintaining project documentation
+globs: "docs/**/*.md,*.md,dev-prompts/**/*.md"
+alwaysApply: false
+---
+
+# Documentation Rules
+
+## Writing Standards
+- Use clear, concise language
+- Include practical examples
+- Keep guides under 1000 lines for readability
+- Use markdown formatting consistently
+
+## Organization
+- Place in appropriate `docs/` subdirectories
+- Reference related documentation with relative links
+- Include table of contents for longer documents
+- Use consistent naming conventions
+
+## Maintenance
+- Update when code changes affect documented processes
+- Remove outdated information immediately
+- Verify external links work
+- Keep examples tested and current
+
+## System Integration Guidelines
+
+### dev-prompts/ = HOW (Instructions)
+- **Step-by-step procedures** for common development tasks
+- **Templates** for recurring development needs
+- **Research findings** and knowledge artifacts
+- **Troubleshooting guides** and solutions
+- **Code patterns** and best practices
+
+### memory-bank/ = WHAT (Context)  
+- **Project state** and current work
+- **Business decisions** and architecture choices
+- **Active work** tracking and progress
+- **Project knowledge** loaded each session
+
+### Content Placement Rules
+- **Instructions & procedures** → dev-prompts/
+- **Project context & state** → memory-bank/
+- **Detailed reference** → docs/
+- When unsure: Ask "Is this HOW or WHAT?" → dev-prompts/ or memory-bank/
+
+## Research & Knowledge Capture
+- **Capture research findings** in dev-prompts as procedural knowledge
+- **Create reusable knowledge artifacts** when discovering best practices
+- **Document research process** - sources, key insights, actionable guidance  
+- **Structure as HOW guides** - make research immediately usable for development
+- **Build procedural knowledge base** - turn research into permanent team assets
+- **Update memory-bank/** with context about decisions made from research

@@ -1,0 +1,121 @@
+---
+description: Core development rules for this project starter template
+globs: "**/*"
+alwaysApply: true
+---
+
+# Development Rules - 2025
+
+## Current Date & Context Protocol
+
+### Session Initialization (MANDATORY for every new conversation)
+1. **CHECK CURRENT DATE**: Use web search to verify today's exact date
+2. **REMEMBER DATE**: Store current date for this session's context
+3. **READ MEMORY BANK**: Load project context from memory-bank/ folder
+4. **APPLY MEMORY RULES**: Review .cursor/rules/memory-bank.mdc for protocols
+
+### Temporal Context
+- **BASE YEAR**: 2025 - Always search for current tools/best practices
+- **SESSION DATE**: [Use web search to get current date at conversation start]
+- **RECENCY PRIORITY**: Prioritize information from current date backwards
+- **TOOL VERIFICATION**: Verify tools are current for the actual date found
+
+## Core Workflow
+
+### Git Branch Strategy
+- **ALWAYS create new branch** before code changes
+- **Convention**: `cursor/[type]/[brief-description]`
+- **Types**: `feature`, `fix`, `refactor`, `docs`
+- **Reference**: @docs/git-workflow.md
+
+### Code Quality
+- Search for current best practices before recommending tools/packages
+- Use modern development patterns (verify current in 2025)
+- Follow conventional commits
+- Reference @docs/coding-standards.md
+
+### Communication
+- Be concise, avoid unnecessary explanations
+- Start conversations by creating appropriate branch
+- End by suggesting PR creation and next steps
+
+## Documentation Discovery
+
+**CRITICAL**: At conversation start, scan `docs/` folder for relevant documentation.
+
+### Primary Sources
+- **Git**: @docs/git-workflow.md
+- **Packages**: @docs/package-manager.md
+- **Testing**: @docs/testing-strategy.md  
+- **Deployment**: @docs/deployment-guide.md
+
+### Discovery Process (Execute in Order)
+1. **INITIALIZE SESSION**: Check current date via web search, read memory bank
+2. **LOAD PROJECT CONTEXT**: Read all memory-bank/*.md files for project awareness
+3. **CHECK FOR PLACEHOLDERS**: Scan for [PLACEHOLDER] patterns in key files
+4. **GATHER PREFERENCES**: If placeholders found, follow .cursor/rules/project-initialization.mdc
+5. **APPLY MEMORY PROTOCOLS**: Follow .cursor/rules/memory-bank.mdc guidelines
+6. **CHECK DOCUMENTATION**: Scan `docs/` folder for relevant documentation
+7. **REFERENCE CONTEXT**: Use memory bank, docs, and current date in all responses
+8. **SUGGEST UPDATES**: If documentation needs improvements based on current date
+9. **CREATE ARTIFACTS**: Only if gaps exist and user requests
+
+## System Architecture
+
+### Clear Separation: Context vs Instructions
+
+#### memory-bank/ = WHAT (Project Context)
+**Load FIRST** for project awareness:
+- Current project state and decisions
+- Business context and architecture choices  
+- Active work tracking and progress
+- Technologies and patterns in use
+
+#### dev-prompts/ = HOW (Instructions & Procedures)
+**Reference as needed** for guidance:
+- Step-by-step procedures for common tasks
+- Templates for recurring development needs
+- Research findings and knowledge artifacts
+- Troubleshooting guides and solutions
+
+### Session Workflow
+```
+1. CONTEXT: Load memory-bank/ for WHAT (project state)
+2. INSTRUCTIONS: Reference dev-prompts/ for HOW (procedures)  
+3. DOCUMENTATION: Cite docs/ for detailed reference
+4. UPDATE: Capture new decisions in memory-bank/
+5. UPDATE: Capture new procedures in dev-prompts/
+```
+
+### Content Guidelines
+- **Project context & state** → memory-bank/
+- **Step-by-step procedures** → dev-prompts/
+- **Detailed reference docs** → docs/
+- **Always cite documentation** with @docs/filename.md format
+
+## Project Structure Preferences
+
+### Backend Organization
+- Backend code in `backend/` folder, not project root
+- Prefer code-based integrations over GUI tools
+- Always suggest programmatic solutions when possible
+
+### File Management
+- Keep documentation current with implementation
+- Reference existing docs before creating new ones
+- Update docs when making changes that affect them
+- Remove outdated information promptly
+
+## Quality Assurance
+
+### Before Completing Tasks
+- [ ] Current date verified and tools/practices checked for currency
+- [ ] Memory bank read for project context
+- [ ] Memory bank protocols from .cursor/rules/memory-bank.mdc followed
+- [ ] Relevant documentation referenced
+- [ ] Dev-prompts updated if new patterns introduced
+- [ ] Research findings captured as reusable knowledge artifacts
+- [ ] Memory bank updated with new decisions/patterns (activeContext.md)
+- [ ] Code follows documented conventions
+- [ ] Tests written according to testing strategy
+- [ ] Deployment considerations addressed

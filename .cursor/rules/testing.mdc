@@ -1,0 +1,34 @@
+---
+description: Testing strategy and patterns for Python and JavaScript
+globs: "**/test_*.py,**/*_test.py,**/*.test.ts,**/*.test.js,**/*.spec.ts"
+alwaysApply: false
+---
+
+# Testing Rules
+
+## Test Structure
+- Follow test pyramid: 70% unit, 20% integration, 10% E2E
+- One assertion per test when possible
+- Use descriptive test names
+- Include setup/teardown when needed
+
+## Python Testing
+- Use `pytest` for all testing
+- Place tests in `tests/` directory
+- Use fixtures for complex setup
+- Mock external dependencies
+- Run with `uv run pytest`
+
+## JavaScript Testing
+- Use `vitest` for modern projects
+- Use React Testing Library for components
+- Mock API calls and external services
+- Test user interactions, not implementation
+- Run with `pnpm test`
+
+## Best Practices
+- Write tests first (TDD when possible)
+- Test behavior, not implementation
+- Keep tests independent
+- Use parameterized tests for multiple scenarios
+- Reference @docs/testing-strategy.md for patterns

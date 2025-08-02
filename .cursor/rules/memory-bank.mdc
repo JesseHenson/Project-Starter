@@ -1,0 +1,49 @@
+---
+description: Memory bank management for persistent project context across chat sessions
+globs: "memory-bank/**/*.md"
+alwaysApply: false
+---
+
+# Memory Bank Management
+
+## Chat Initialization Protocol (MANDATORY for new conversations)
+- **FIRST**: Check current date via web search and store for session
+- **SECOND**: Read all memory-bank/*.md files for project context
+- **THIRD**: Apply protocols from this memory-bank rule
+- **VERIFY**: Ensure memory bank context is loaded before any project work
+- **COMMANDS**: "Check date and read memory bank" or "Initialize session"
+
+## File Structure & Purpose
+- **projectbrief.md** - Core requirements, goals, project scope
+- **productContext.md** - Why project exists, business purpose
+- **systemPatterns.md** - Architecture, technical decisions, patterns
+- **techContext.md** - Technologies, development setup, tools
+- **activeContext.md** - Current work focus, recent decisions
+- **progress.md** - Project status, completed items, known issues
+
+## Update Protocol
+- **Update activeContext.md** after major decisions or changes (include date)
+- **Refresh progress.md** when completing tasks or milestones (include date)
+- **Add to systemPatterns.md** when establishing new patterns (with date context)
+- **Verify tool currency** using current date when recommending tools/practices
+- **Maintain concise files** - under 200 lines each to optimize token usage
+
+## Usage Commands
+- **"Read memory bank"** - Load all context files for current session
+- **"Update memory bank"** - Refresh files with recent changes
+- **"PLAN mode"** - Enter planning with full memory context
+- **"ACT mode"** - Execute tasks with project awareness
+
+## Content Guidelines
+- Use bullet points and structured formats for AI parsing
+- Include concrete examples rather than abstract descriptions
+- Date important decisions for context tracking
+- Focus on decisions and reasoning, not just facts
+- Archive completed context to prevent information overload
+
+## Integration with Project
+- **Reference docs/** folder for detailed documentation
+- **Reference dev-prompts/** for HOW to do tasks (procedures)
+- **Focus memory-bank/** on WHAT you're working on (context)
+- **Connect with .cursor/rules** for development patterns
+- **Maintain consistency** with project conventions

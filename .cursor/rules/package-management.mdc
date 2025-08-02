@@ -1,0 +1,28 @@
+---
+description: Rules for package management with uv and pnpm
+globs: "**/pyproject.toml,**/package.json,**/uv.lock,**/pnpm-lock.yaml"
+alwaysApply: false
+---
+
+# Package Management Rules
+
+## Python with uv
+- Use `uv` for all Python dependency management
+- Add dependencies with `uv add <package>`
+- Use `uv add --dev <package>` for development dependencies
+- Always commit `uv.lock` file
+- Reference @docs/package-manager.md for details
+
+## Node.js with pnpm
+- Use `pnpm` for all Node.js projects
+- Install with `pnpm install`
+- Add dependencies with `pnpm add <package>`
+- Use `pnpm add -D <package>` for dev dependencies
+- Always commit `pnpm-lock.yaml`
+
+## Best Practices
+- Install in virtual environments, not globally
+- Update project configs, not just environment
+- Use exact versions for critical dependencies
+- Regularly audit dependencies for security
+- Reference project-level dependency management

@@ -1,0 +1,97 @@
+---
+description: Rules for initializing new projects and gathering deployment preferences
+globs: "**/*"
+alwaysApply: true
+---
+
+# Project Initialization Rules
+
+## Placeholder Detection Protocol
+
+### When Starting New Project Conversations
+**MANDATORY CHECK**: Scan for placeholder patterns in key files:
+
+#### Detection Patterns
+Look for these placeholder formats:
+- `[PLATFORM_NAME]` - Deployment platform choices
+- `[PROJECT_TYPE]` - Application type specification  
+- `[TECH_STACK]` - Technology stack selection
+- `[DEPLOYMENT_METHOD]` - Deployment workflow preferences
+- `[CDN_PROVIDER]` - CDN and frontend hosting
+- `[BACKEND_PROVIDER]` - Backend and API hosting
+
+#### Files to Scan
+- `docs/deployment_guide.md`
+- `dev-prompts/deployment/*.md`
+- `memory-bank/techContext.md`
+- Any files with `[PLACEHOLDER]` patterns
+
+## Preference Gathering Workflow
+
+### When Placeholders Detected
+1. **ANNOUNCE**: "I notice this is a new project with placeholder configurations"
+2. **WEB SEARCH**: Research current 2025 best practices for detected categories
+3. **OFFER SUGGESTIONS**: Present current tools with pros/cons
+4. **GATHER PREFERENCES**: Ask user for specific choices
+5. **UPDATE MEMORY BANK**: Store decisions in `techContext.md`
+6. **REPLACE PLACEHOLDERS**: Update all relevant files
+7. **CONFIRM**: "Project preferences configured and saved to memory bank"
+
+### Example Preference Questions
+```
+For Frontend/CDN hosting, current 2025 options include:
+- Netlify (excellent CDN, easy setup)
+- Vercel (great for Next.js, fast global edge)
+- Cloudflare Pages (integrated with Cloudflare ecosystem)
+
+For Backend/API hosting:
+- Cloudflare Workers (serverless, global edge)
+- Railway (simple deployment, good for full-stack)
+- Fly.io (global deployment, Docker-based)
+
+What are your preferences for this project?
+```
+
+## Update Memory Bank Protocol
+
+### Store Decisions in techContext.md
+```markdown
+## Deployment Preferences (Configured: [DATE])
+
+### Frontend/Static Hosting
+- **Preferred**: [USER_CHOICE]
+- **Reasoning**: [WHY_CHOSEN]
+- **CLI Tool**: [DEPLOYMENT_CLI]
+
+### Backend/API Hosting  
+- **Preferred**: [USER_CHOICE]
+- **Reasoning**: [WHY_CHOSEN]
+- **CLI Tool**: [DEPLOYMENT_CLI]
+
+### Infrastructure
+- **Domain Management**: [PROVIDER]
+- **CDN**: [PROVIDER]
+- **Additional Services**: [LIST]
+```
+
+## Placeholder Replacement Rules
+
+### Replace ALL Instances
+- Update `docs/deployment_guide.md`
+- Update `dev-prompts/deployment/*.md`
+- Update any project-specific documentation
+- Keep examples of unused platforms as "Alternative Options"
+
+### Maintain Flexibility
+- Keep alternative options documented
+- Include "Alternative Platforms" sections
+- Note why primary choices were made
+- Allow for project-specific overrides
+
+## Integration with Existing Systems
+
+### Leverage Current Features
+- **Date-aware search**: Get current 2025 tool information
+- **Memory bank**: Store persistent preferences
+- **Dev-prompts**: Capture procedures for chosen tools
+- **Documentation rules**: Keep everything current and tested
