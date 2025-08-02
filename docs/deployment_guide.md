@@ -30,29 +30,30 @@
 
 ## Deployment Platforms
 
-### Frontend/Static Hosting: [CDN_PROVIDER]
-- **Service**: [NETLIFY | VERCEL | CLOUDFLARE_PAGES]
+### Primary Platform: [PLATFORM_NAME]
+- **Service**: [e.g., Vercel, Netlify, Railway, Fly.io, AWS, GCP, Azure]
 - **Account**: [ACCOUNT_INFO]
-- **Region**: [GLOBAL | REGION_SPECIFIC]
-- **CLI Tool**: [netlify-cli | vercel | wrangler]
+- **Region**: [DEPLOYMENT_REGION]
 - **Pricing Tier**: [FREE/HOBBY/PRO]
+
+### Frontend/Static Hosting: [CDN_PROVIDER]
+- **Service**: [NETLIFY | VERCEL | CLOUDFLARE_PAGES | OTHER]
+- **CLI Tool**: [netlify-cli | vercel | wrangler | custom]
+- **Use Cases**: [STATIC_SITES | SPA | JAMSTACK | OTHER]
 
 ### Backend/API Hosting: [BACKEND_PROVIDER]
-- **Service**: [CLOUDFLARE_WORKERS | RAILWAY | VERCEL | FLY_IO]
-- **Account**: [ACCOUNT_INFO]
-- **Region**: [GLOBAL_EDGE | REGION_SPECIFIC]
-- **CLI Tool**: [wrangler | railway | vercel | fly]
-- **Pricing Tier**: [FREE/HOBBY/PRO]
+- **Service**: [CLOUDFLARE_WORKERS | RAILWAY | VERCEL | FLY_IO | OTHER]
+- **CLI Tool**: [wrangler | railway | vercel | fly | custom]
+- **Architecture**: [SERVERLESS | CONTAINERS | TRADITIONAL | MICROSERVICES]
 
-### Infrastructure Provider: [INFRASTRUCTURE_PROVIDER]
-- **Domain Management**: [CLOUDFLARE | NAMECHEAP | GODADDY]
-- **CDN**: [CLOUDFLARE | NETLIFY | VERCEL]
-- **Analytics**: [CLOUDFLARE | VERCEL | CUSTOM]
+### Database: [DATABASE_PROVIDER]
+- **Type**: [POSTGRESQL | MYSQL | MONGODB | SQLITE | OTHER]
+- **Provider**: [PLANETSCALE | SUPABASE | CLOUDFLARE_D1 | AWS_RDS | OTHER]
+- **Connection**: [POOLING | DIRECT | OTHER]
 
 ### Alternative Platforms (if any)
-- **Frontend Alternative**: [PLATFORM_NAME]
-- **Backend Alternative**: [PLATFORM_NAME]
-- **Reason for alternatives**: [COST | FEATURES | PERFORMANCE]
+- **Backup Platform**: [PLATFORM_NAME]
+- **Reason for alternative**: [REASON]
 
 ## Environment Variables
 

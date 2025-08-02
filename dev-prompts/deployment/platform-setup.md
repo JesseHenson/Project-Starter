@@ -1,22 +1,22 @@
 # Platform Deployment Setup
 
 ## Overview
-Guide for setting up deployment using your configured platform preferences. This guide adapts to the platforms chosen during project initialization.
+Guide for setting up deployment on modern platforms. This guide will be automatically configured based on your platform preferences during project initialization.
 
 ## Prerequisites
 - Project code ready for deployment
-- Platform accounts created for your chosen providers
-- Environment variables identified  
+- Platform account created for your chosen provider
+- Environment variables identified
 - Database provider chosen (if needed)
 - CLI tools installed for your platforms
 
 ## Platform Configurations
 
-> **Note**: These will be automatically updated based on your project preferences. If you see placeholders like [CDN_PROVIDER], run the project initialization workflow.
+> **Note**: These sections will be automatically updated based on your project preferences. If you see placeholders like [CDN_PROVIDER], run the project initialization workflow.
 
 ### Frontend/Static Hosting: [CDN_PROVIDER]
 
-#### Netlify Setup (if chosen)
+#### Option 1: Netlify
 ```bash
 # Install Netlify CLI
 npm install -g netlify-cli
@@ -27,7 +27,17 @@ netlify init
 netlify deploy --prod
 ```
 
-#### Cloudflare Pages Setup (if chosen)
+#### Option 2: Vercel
+```bash
+# Install Vercel CLI
+npm install -g vercel
+
+# Login and deploy
+vercel login
+vercel --prod
+```
+
+#### Option 3: Cloudflare Pages
 ```bash
 # Install Wrangler CLI
 npm install -g wrangler
@@ -38,30 +48,9 @@ wrangler pages create [project-name]
 wrangler pages deploy dist
 ```
 
-#### Vercel Setup (if chosen)
-```bash
-# Install Vercel CLI
-npm install -g vercel
-
-# Login and deploy
-vercel login
-vercel --prod
-```
-
 ### Backend/API Hosting: [BACKEND_PROVIDER]
 
-#### Cloudflare Workers Setup (if chosen)
-```bash
-# Install Wrangler CLI (if not installed)
-npm install -g wrangler
-
-# Login and create Worker
-wrangler login
-wrangler init [worker-name]
-wrangler deploy
-```
-
-#### Railway Setup (if chosen)
+#### Option 1: Railway
 ```bash
 # Install Railway CLI
 npm install -g @railway/cli
@@ -72,7 +61,7 @@ railway init
 railway up
 ```
 
-#### Fly.io Setup (if chosen)
+#### Option 2: Fly.io
 ```bash
 # Install Fly CLI
 curl -L https://fly.io/install.sh | sh
@@ -80,6 +69,17 @@ curl -L https://fly.io/install.sh | sh
 # Login and deploy
 fly auth login
 fly launch
+```
+
+#### Option 3: Cloudflare Workers
+```bash
+# Install Wrangler CLI
+npm install -g wrangler
+
+# Login and create Worker
+wrangler login
+wrangler init [worker-name]
+wrangler deploy
 ```
 
 ## Step-by-Step Deployment

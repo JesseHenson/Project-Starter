@@ -1,33 +1,33 @@
 # Technology Context
 
-## Deployment Preferences (Configured: 2025-01-XX)
+## Deployment Preferences (To Be Configured)
 
-### Frontend/Static Hosting
-- **Preferred**: Netlify
-- **Reasoning**: Excellent CDN performance, seamless build integration, great developer experience
-- **CLI Tool**: netlify-cli
-- **Use Cases**: Static sites, React/Vue/Angular apps, JAMstack applications
-- **Alternative**: Vercel (for Next.js projects or when Vercel-specific features needed)
+### Frontend/Static Hosting: [CDN_PROVIDER]
+- **Preferred**: [NETLIFY | VERCEL | CLOUDFLARE_PAGES]
+- **Reasoning**: [DEPLOYMENT_REASONING]
+- **CLI Tool**: [netlify-cli | vercel | wrangler]
+- **Use Cases**: [PROJECT_TYPE_FRONTEND]
+- **Alternative**: [ALTERNATIVE_FRONTEND_PLATFORM]
 
-### Backend/API Hosting  
-- **Preferred**: Cloudflare Workers
-- **Reasoning**: Global edge deployment, serverless architecture, integrated with Cloudflare ecosystem
-- **CLI Tool**: wrangler
-- **Use Cases**: APIs, serverless functions, edge computing, microservices
-- **Alternative**: Railway (for traditional server architecture or long-running processes)
+### Backend/API Hosting: [BACKEND_PROVIDER]
+- **Preferred**: [CLOUDFLARE_WORKERS | RAILWAY | VERCEL | FLY_IO]
+- **Reasoning**: [BACKEND_REASONING]
+- **CLI Tool**: [wrangler | railway | vercel | fly]
+- **Use Cases**: [PROJECT_TYPE_BACKEND]
+- **Alternative**: [ALTERNATIVE_BACKEND_PLATFORM]
 
-### Infrastructure & Domain Management
-- **Domain Management**: Cloudflare
-- **CDN**: Cloudflare (API) + Netlify (frontend assets)
-- **Analytics**: Cloudflare Analytics + Netlify Analytics
-- **Security**: Cloudflare security suite (DDoS, WAF, SSL)
-- **Additional Services**: Cloudflare Workers KV, R2 storage when needed
+### Infrastructure & Services: [INFRASTRUCTURE_PROVIDER]
+- **Domain Management**: [CLOUDFLARE | NAMECHEAP | GODADDY]
+- **CDN**: [PLATFORM_CDN]
+- **Analytics**: [ANALYTICS_PLATFORM]
+- **Security**: [SECURITY_PROVIDER]
+- **Additional Services**: [ADDITIONAL_SERVICES]
 
-### Decision Logic
-- **CDN-first**: If it can be served via CDN → Netlify
-- **Edge-first**: If it needs computation → Cloudflare Workers  
-- **Vercel exception**: Next.js projects or Vercel-specific features → Vercel
-- **Traditional server**: Long-running processes or large dependencies → Railway/Fly.io
+### Decision Logic (To Be Defined)
+- **Primary Strategy**: [DEPLOYMENT_STRATEGY]
+- **Technology Focus**: [TECH_FOCUS]
+- **Scaling Approach**: [SCALING_STRATEGY]
+- **Cost Optimization**: [COST_STRATEGY]
 
 ## Development Environment
 - **Primary IDE**: Cursor AI with modern rules configuration

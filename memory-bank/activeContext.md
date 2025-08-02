@@ -1,12 +1,12 @@
 # Active Context
 
 ## Current Sprint/Focus
-- **Primary Objective**: Dynamic project initialization system with deployment preferences
+- **Primary Objective**: Create clean starter template with universal patterns only
 - **Key Features Being Developed**: 
-  - Smart placeholder detection and preference gathering workflow
-  - Cloudflare + Netlify deployment patterns and examples
-  - Automatic documentation updates based on tool choices
-  - Web search integration for current 2025 best practices
+  - Deployment preferences reset to placeholders for maximum flexibility
+  - Universal development patterns and best practices retained
+  - Platform-agnostic configuration templates
+  - Dynamic preference system available for any team's needs
 
 ## Recent Decisions
 - **2025-01-XX**: Adopted modern `.cursor/index.mdc` format over legacy `.cursorrules`
@@ -16,8 +16,8 @@
 - **2025-01-XX**: Consolidated memory bank usage into memory-bank/usage-guide.md
 - **2025-01-XX**: Updated cursor rules for clearer boundaries between context and instructions
 - **2025-01-XX**: Implemented dynamic project initialization with placeholder detection
-- **2025-01-XX**: Added Cloudflare + Netlify deployment preference patterns
-- **2025-01-XX**: Created smart preference gathering workflow with web search integration
+- **2025-01-XX**: Created branch-based preference system for reusable templates
+- **2025-01-XX**: Reset starter template to universal patterns with deployment flexibility
 - **2025-01-XX**: Added memory bank system based on community best practices
 - **2025-01-XX**: Implemented date-aware session initialization protocol
 - **2025-01-XX**: Enhanced memory bank rules to include temporal context verification
